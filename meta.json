@@ -1,0 +1,17 @@
+{
+  "num": 51,
+  "title": "Self-Driving Car Path Finder",
+  "concept": "Reinforcement learning basics",
+  "summary": "Grid-world car learns to avoid obstacles and reach a goal.",
+  "kind": "rl_grid",
+  "labels": [
+    "path"
+  ],
+  "demo_map": {
+    "path": "path found"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
